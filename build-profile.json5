@@ -5,13 +5,13 @@
         "name": "default",
         "type": "HarmonyOS",
         "material": {
-          "storeFile": "/Users/onurciner/huawei.p12",
+          "storeFile": "/Users/onurciner/HuaweiWatchCerts/huawei.p12",
           "storePassword": "000000189704397AA611ED31429C1A4003AFD03F43BFB3F3AEC09C6262976ECAA4B28F5770FBAB9D",
           "keyAlias": "key0",
           "keyPassword": "0000001847C509089BAD97E2701F2A1DD4C6A40049FC94E4B54C91B3310D8249451D390760AC3060",
           "signAlg": "SHA256withECDSA",
-          "profile": "/Users/onurciner/HelloWatchDebugProfileDebug.p7b",
-          "certpath": "/Users/onurciner/HelloWatchDebug.cer"
+          "profile": "/Users/onurciner/HuaweiWatchCerts/HelloWatchDebugProfileDebug.p7b",
+          "certpath": "/Users/onurciner/HuaweiWatchCerts/HelloWatchDebug.cer"
         }
       }
     ],
