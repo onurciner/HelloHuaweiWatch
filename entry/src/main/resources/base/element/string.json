@@ -1,0 +1,12 @@
+{
+  "string": [
+    {
+      "name": "MainAbility_desc",
+      "value": "HUAWEI WATCH Air icin Hello World uygulamasi"
+    },
+    {
+      "name": "MainAbility_label",
+      "value": "Hello Watch"
+    }
+  ]
+}

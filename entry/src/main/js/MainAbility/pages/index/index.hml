@@ -1,0 +1,5 @@
+<div class="container">
+    <text class="title">{{ message }}</text>
+    <text class="subtitle">{{ subtitle }}</text>
+    <input class="tap-button" type="button" value="Dokun" onclick="onTap"></input>
+</div>
